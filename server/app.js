@@ -114,3 +114,7 @@ export const createApp = (io = null) => {
 
   return app;
 };
+
+// Default Express app export for Vercel Services (framework: "express", entrypoint: "app.js")
+const app = createApp();
+export default app;
